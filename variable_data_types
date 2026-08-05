@@ -1,0 +1,64 @@
+# In Python, a variable is a named container used to store data values in your computer's memory.
+age = 25              # Stores an integer (whole number)
+price = 19.99         # Stores a float (decimal number)
+user_name = "Alice"   # Stores a string (text)
+is_active = True      # Stores a boolean (True/False value)
+
+print(user_name)      # Output: Alice
+# *. Rules for Naming Variables
+# Allowed characters: Use only letters, numbers, and underscores (A-z, 0-9, and _)
+# No starting digits: A name cannot begin with a number (e.g., 3score is invalid).
+# Case-sensitive: age, Age, and AGE are treated as three completely different variables.
+# No reserved words: You cannot use core Python keywords like if, else, for, or class.
+x = 10        # x is an integer
+x = "Hello"   # x is now a string
+x, y, z = 1, 2, 3
+print(type(price))  # Output: <class 'float'>
+# In Python, data types classify the value you store inside a variable so the computer knows what operations it can perform on it.
+
+# 1.Category  Type     Syntax Example      Common_Use_Case
+# 2.Text       str     name = "Alice"       Usernames, messages, addresses.
+# 3.Numeric    int     count = 42           Counting items, loops, ages.
+# 4.Numeric    float   price = 19.9         Prices, percentages, scientific data.
+# 5.Boolean    bool    is_valid = True      Conditional switches, flags.
+# 6.Sequence   list    items = [1, 2, 3]    Ordered, changeable groups.
+# 7.Sequence   tuple   point = (4, 5)       Fixed coordinates, constant lists.
+# 8.Mapping    dict    user = {"id": 1}     Key-value records, database rows.
+# 9.Set        set     unique = {1, 2}      Removing duplicates, math sets .
+
+# String (Must be inside single or double quotes)
+greeting = "Hello, World!"
+print(greeting)
+print(type(greeting))
+
+# Integer (Whole number, positive or negative)
+year = 2026
+print(year)
+# Float (Has a decimal point)
+pi = 3.14159
+print(pi)
+is_logged_in = True
+has_permission = False
+
+# List: Ordered, mutable (can change), allows duplicates
+shopping_list = ["apple", "banana", "apple"]
+print(shopping_list )
+# Tuple: Ordered, immutable (cannot change)
+screen_dimensions = (1920, 1080)
+print(screen_dimensions)
+# Dictionary: Unordered key-value pairs
+employee = {"name": "Bob", "role": "Developer"}
+print(employee)
+# Checking type
+x = 10
+print(type(x))  # Output: <class 'int'>
+
+# Type Casting (Conversion)
+age_str = "25"
+age_int = int(age_str)  # Converts string "25" to integer 25
+price_int = int(19.99)  # Truncates to 19
+
+
+
+
+
